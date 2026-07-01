@@ -27,13 +27,13 @@ class TransactionHistoryList extends StatelessWidget {
                     'ดูทั้งหมด',
                     style: TextStyle(
                       fontSize: 12,
-                      color: Color(0xFF2E7D32),
+                      color: Color(0xFF81B683),
                       fontWeight: FontWeight.bold,
                     ),
                   ),
                   Icon(
                     Icons.chevron_right,
-                    color: Color(0xFF2E7D32),
+                    color: Color(0xFF81B683),
                     size: 16,
                   ),
                 ],
@@ -45,7 +45,7 @@ class TransactionHistoryList extends StatelessWidget {
         // Transaction List
         _buildTransactionItem(
           icon: Icons.qr_code_scanner,
-          iconColor: const Color(0xFF2E7D32),
+          iconColor: const Color(0xFF81B683),
           iconBgColor: const Color(0xFFEAF5EA),
           title: 'สแกน QR code ที่ร้านกระเจี๊ยบ',
           date: '02/09/2568',
@@ -56,7 +56,7 @@ class TransactionHistoryList extends StatelessWidget {
         ),
         _buildTransactionItem(
           icon: Icons.qr_code_scanner,
-          iconColor: const Color(0xFF2E7D32),
+          iconColor: const Color(0xFF81B683),
           iconBgColor: const Color(0xFFEAF5EA),
           title: 'สแกน QR code ที่ร้านลูกชิ้นอ้วน',
           date: '01/09/2568',
@@ -67,7 +67,7 @@ class TransactionHistoryList extends StatelessWidget {
         ),
         _buildTransactionItem(
           icon: Icons.card_giftcard,
-          iconColor: Colors.red[700]!,
+          iconColor: const Color(0xFFE89090),
           iconBgColor: const Color(0xFFFFEBEE),
           title: 'แลกกระบอกน้ำตราหมี',
           date: '03/08/2568',
@@ -78,7 +78,7 @@ class TransactionHistoryList extends StatelessWidget {
         ),
         _buildTransactionItem(
           icon: Icons.star_outline,
-          iconColor: const Color(0xFF2E7D32),
+          iconColor: const Color(0xFF81B683),
           iconBgColor: const Color(0xFFEAF5EA),
           title: 'โบนัสกิจกรรม แต้ม x2',
           date: '28/07/2568',
@@ -161,7 +161,7 @@ class TransactionHistoryList extends StatelessWidget {
             style: TextStyle(
               fontSize: 13.5,
               fontWeight: FontWeight.bold,
-              color: isPositive ? const Color(0xFF2E7D32) : Colors.red[700],
+              color: isPositive ? const Color(0xFF81B683) : const Color(0xFFE89090),
             ),
           ),
           const SizedBox(width: 4),

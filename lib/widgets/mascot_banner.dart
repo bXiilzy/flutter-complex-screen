@@ -45,7 +45,7 @@ class MascotBanner extends StatelessWidget {
               decoration: BoxDecoration(
                 color: Colors.green[100],
                 borderRadius: BorderRadius.circular(3),
-                border: Border.all(color: const Color(0xFF2E7D32), width: 1.5),
+                border: Border.all(color: const Color(0xFF81B683), width: 1.5),
               ),
             ),
           ),
@@ -58,7 +58,7 @@ class MascotBanner extends StatelessWidget {
               decoration: BoxDecoration(
                 color: Colors.green[100],
                 borderRadius: BorderRadius.circular(3),
-                border: Border.all(color: const Color(0xFF2E7D32), width: 1.5),
+                border: Border.all(color: const Color(0xFF81B683), width: 1.5),
               ),
             ),
           ),
@@ -76,7 +76,7 @@ class MascotBanner extends StatelessWidget {
                   bottomLeft: Radius.circular(8),
                   bottomRight: Radius.circular(8),
                 ),
-                border: Border.all(color: const Color(0xFF2E7D32), width: 1.5),
+                border: Border.all(color: const Color(0xFF81B683), width: 1.5),
               ),
               child: Stack(
                 alignment: Alignment.center,
@@ -153,7 +153,7 @@ class MascotBanner extends StatelessWidget {
                     bottom: 6,
                     child: Icon(
                       Icons.recycling,
-                      color: Colors.green[700],
+                      color: const Color(0xFF81B683),
                       size: 16,
                     ),
                   ),
@@ -170,7 +170,7 @@ class MascotBanner extends StatelessWidget {
                   angle: -0.2,
                   child: const Icon(
                     Icons.eco,
-                    color: Color(0xFF2E7D32),
+                    color: Color(0xFF81B683),
                     size: 12,
                   ),
                 ),
@@ -178,7 +178,7 @@ class MascotBanner extends StatelessWidget {
                   angle: 0.2,
                   child: const Icon(
                     Icons.eco,
-                    color: Color(0xFF2E7D32),
+                    color: Color(0xFF81B683),
                     size: 12,
                   ),
                 ),
@@ -195,7 +195,7 @@ class MascotBanner extends StatelessWidget {
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(3),
-                border: Border.all(color: const Color(0xFF2E7D32), width: 1.5),
+                border: Border.all(color: const Color(0xFF81B683), width: 1.5),
               ),
             ),
           ),
@@ -208,7 +208,7 @@ class MascotBanner extends StatelessWidget {
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(3),
-                border: Border.all(color: const Color(0xFF2E7D32), width: 1.5),
+                border: Border.all(color: const Color(0xFF81B683), width: 1.5),
               ),
             ),
           ),
@@ -222,7 +222,7 @@ class MascotBanner extends StatelessWidget {
                 angle: 0.5,
                 child: const Icon(
                   Icons.eco,
-                  color: Color(0xFF2E7D32),
+                  color: Color(0xFF81B683),
                   size: 60,
                 ),
               ),

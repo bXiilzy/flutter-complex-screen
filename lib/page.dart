@@ -29,7 +29,7 @@ class _MyPageState extends State<MyPage> {
             Container(
               padding: const EdgeInsets.all(4),
               decoration: const BoxDecoration(
-                color: Color(0xFF2E7D32),
+                color: Color(0xFF81B683),
                 shape: BoxShape.circle,
               ),
               child: const Icon(Icons.eco, color: Colors.white, size: 24),
@@ -38,7 +38,7 @@ class _MyPageState extends State<MyPage> {
             const Text(
               'GreenPoint',
               style: TextStyle(
-                color: Color(0xFF2E7D32), // Green color
+                color: Color(0xFF81B683), // Green color
                 fontWeight: FontWeight.bold,
                 fontSize: 28,
               ),
@@ -124,7 +124,7 @@ class _MyPageState extends State<MyPage> {
         },
         type: BottomNavigationBarType.fixed,
         backgroundColor: Colors.white,
-        selectedItemColor: const Color(0xFF2E7D32),
+        selectedItemColor: const Color(0xFF81B683),
         unselectedItemColor: Colors.grey[500],
         selectedFontSize: 11,
         unselectedFontSize: 11,

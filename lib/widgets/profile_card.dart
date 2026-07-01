@@ -77,7 +77,7 @@ class ProfileCard extends StatelessWidget {
                         color: const Color(0xFFEAF5EA),
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(
-                          color: const Color(0xFF2E7D32),
+                          color: const Color(0xFF81B683),
                           width: 1,
                         ),
                       ),
@@ -85,14 +85,14 @@ class ProfileCard extends StatelessWidget {
                         children: [
                           Icon(
                             Icons.eco,
-                            color: Color(0xFF2E7D32),
+                            color: Color(0xFF81B683),
                             size: 12,
                           ),
                           SizedBox(width: 2),
                           Text(
                             'Level 5',
                             style: TextStyle(
-                              color: Color(0xFF2E7D32),
+                              color: Color(0xFF81B683),
                               fontSize: 10,
                               fontWeight: FontWeight.bold,
                             ),
@@ -121,7 +121,7 @@ class ProfileCard extends StatelessWidget {
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Color(0xFF2E7D32),
+                        color: Color(0xFF81B683),
                       ),
                     ),
                     Text(
@@ -150,7 +150,7 @@ class ProfileCard extends StatelessWidget {
                       child: Container(
                         height: 8,
                         decoration: BoxDecoration(
-                          color: const Color(0xFF2E7D32),
+                          color: const Color(0xFF81B683),
                           borderRadius: BorderRadius.circular(4),
                         ),
                       ),

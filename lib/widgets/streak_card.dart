@@ -32,7 +32,7 @@ class StreakCard extends StatelessWidget {
                       ),
                       child: const Icon(
                         Icons.whatshot,
-                        color: Color(0xFF2E7D32),
+                        color: Color(0xFF81B683),
                         size: 18,
                       ),
                     ),
@@ -57,7 +57,7 @@ class StreakCard extends StatelessWidget {
                               style: TextStyle(
                                 fontSize: 18,
                                 fontWeight: FontWeight.bold,
-                                color: Color(0xFF2E7D32),
+                                color: Color(0xFF81B683),
                               ),
                             ),
                             Text(
@@ -121,7 +121,7 @@ class StreakCard extends StatelessWidget {
           height: 20,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            color: isChecked ? const Color(0xFF2E7D32) : Colors.grey[200],
+            color: isChecked ? const Color(0xFF81B683) : Colors.grey[200],
           ),
           child: isChecked
               ? const Icon(Icons.check, color: Colors.white, size: 12)
